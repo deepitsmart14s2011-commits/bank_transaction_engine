@@ -1,0 +1,14 @@
+
+pandas
+numpy
+sqlalchemy
+mysql-connector-python
+matplotlib
+streamlit
+plotly
+openpyxl
+python-dotenv
+jupyter
+pytest
+fastapi
+uvicorn
