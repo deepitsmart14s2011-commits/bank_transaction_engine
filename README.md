@@ -532,3 +532,25 @@ Production banking systems require additional controls such as secure authorizat
 **Repository:** Add your GitHub repository URL here.
 
 **Portfolio Objective:** Demonstrate practical skills in Python development, data validation, database integration, SQL analytics, automated reporting, dashboard development, and software testing.
+
+## 18. Project Screenshots
+
+### Dashboard Overview
+
+![Dashboard Overview](docs/images/dashboard_overview.jpg)
+
+### Daily Transaction Analysis
+
+![Daily Transactions](docs/images/daily_transactions.png)
+
+### Banking Channel Analysis
+
+![Channel Analysis](docs/images/channel_analysis.png)
+
+### Customer Analysis
+
+![Customer Analysis](docs/images/customer_analysis.png)
+
+### Transaction Details
+
+![Transaction Details](docs/images/transaction_details.png)

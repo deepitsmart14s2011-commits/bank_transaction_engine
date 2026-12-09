@@ -1,8 +1,6 @@
 import sys
 from pathlib import Path
 
-
-
 # Find the main project directory
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
@@ -11,12 +9,14 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 
-
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+
 from sqlalchemy import text
 from src.database import get_database_engine
+
+
 # ==================================================
 # 1. PAGE CONFIGURATION
 # ==================================================
